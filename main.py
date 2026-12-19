@@ -18,6 +18,8 @@ import decision_tree_scratch as dts      # our from-scratch Decision Tree
 import expert_system as es               # our from-scratch Expert System
 
 DATA = BASE / "Data"
+if not (DATA / "heart_train.csv").exists():   # files uploaded to the repo root instead
+    DATA = BASE
 RESULT = BASE / "Result"
 
 # ---- settings (match your own results) ----
